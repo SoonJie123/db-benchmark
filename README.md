@@ -83,9 +83,9 @@ db-benchmark/
 | Access Control | Staff: Unauthorized `DROP` | Denied | Denied |
 
 ## Generated Charts
-![CRUD Comparison](results/charts/fig1_crud_comparison.png)
+![CRUD Comparison](/charts/fig1_crud_comparison.png)
 
-![Scalability Curves](results/charts/fig2_scalability_curves.png)
+![Scalability Curves](/charts/fig2_scalability_curves.png)
 
 ## Execution Proof Screenshots
 
