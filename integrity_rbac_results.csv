@@ -1,0 +1,6 @@
+Test,MySQL,MongoDB
+Referential Integrity (Invalid customer_id),BLOCKED (1452: Foreign key constraint fails),ALLOWED (No native foreign keys; orphaned order inserted)
+Multi-Step Order+Payment Rollback (ACID),ROLLED BACK CLEANLY (Orphaned orders remaining: 0),PARTIAL WRITE (Orphaned orders remaining: 1; requires replica set for ACID tx)
+Analyst Role: Read Orders,ALLOWED,ALLOWED
+Analyst Role: Unauthorized DELETE,DENIED (Access denied for DELETE),DENIED (Not authorized to execute delete)
+Staff Role: Unauthorized DROP,DENIED (DROP command denied),DENIED (Not authorized to dropDatabase)
