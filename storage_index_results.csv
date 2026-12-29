@@ -1,0 +1,9 @@
+Metric,MySQL,MongoDB
+Data_Size_MB,9.078,3.695
+Index_Size_MB,9.094,2.648
+Total_Storage_MB,18.172,6.344
+Unindexed_Range_Query_Mean_ms,19.54,38.46
+Unindexed_Range_Query_Std_ms,0.2,2.96
+Indexed_Range_Query_Mean_ms,11.86,15.91
+Indexed_Range_Query_Std_ms,1.12,3.93
+Index_Speedup_Percent,39.3,58.6
